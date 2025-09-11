@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Responsive Layout Test</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <style>
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            background: rgba(0,0,0,0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            z-index: 9999;
+        }
+        
+        .test-section {
+            border: 2px dashed #007bff;
+            margin: 20px 0;
+            padding: 20px;
+            background: rgba(0,123,255,0.1);
+        }
+        
+        .test-box {
+            background: #28a745;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Debug Info -->
+    <div class="debug-info">
+        <div>Screen: <span id="screen-size"></span></div>
+        <div>Container: <span id="container-width"></span></div>
+        <div>Viewport: <span id="viewport-size"></span></div>
+    </div>
+
+    <!-- Navigation Test -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-blog me-2"></i>Responsive Test
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            <i class="fas fa-home me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fas fa-magic me-1"></i>Demo
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+        <!-- Header Test -->
+        <div class="test-section">
+            <h2>Header Test</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h1 class="display-4 mb-3">
+                                <i class="fas fa-magic text-primary me-3"></i>
+                                Responsive Layout Test
+                            </h1>
+                            <p class="lead">
+                                Testing responsive design across different screen sizes
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Test -->
+        <div class="test-section">
+            <h2>Bootstrap Grid Test</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="test-box">Col-MD-4</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="test-box">Col-MD-4</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="test-box">Col-MD-4</div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="test-box">Col-MD-6</div>
+                </div>
+                <div class="col-md-6">
+                    <div class="test-box">Col-MD-6</div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-12">
+                    <div class="test-box">Col-12 (Full Width)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card Test -->
+        <div class="test-section">
+            <h2>Card Layout Test</h2>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5>Test Card 1</h5>
+                        </div>
+                        <div class="card-body">
+                            <p>This card should be responsive and look good on all screen sizes.</p>
+                            <button class="btn btn-primary">Test Button</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5>Test Card 2</h5>
+                        </div>
+                        <div class="card-body">
+                            <p>Cards should stack vertically on mobile devices.</p>
+                            <button class="btn btn-success">Another Button</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Container Test -->
+        <div class="test-section">
+            <h2>Quiz Container Test</h2>
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <div class="quiz-progress">
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 50%"></div>
+                        </div>
+                        <span class="question-counter">Question 1 of 5</span>
+                    </div>
+                    <div class="quiz-timer">
+                        <i class="fas fa-clock"></i>
+                        <span class="time-left">30</span>s
+                    </div>
+                </div>
+                <div class="quiz-content">
+                    <h3>Sample Quiz Question</h3>
+                    <p>This quiz container should be responsive and fit properly on all screen sizes.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel Container Test -->
+        <div class="test-section">
+            <h2>Carousel Container Test</h2>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: linear-gradient(45deg, #007bff, #28a745); color: white; font-size: 24px;">
+                        <div class="text-center">
+                            <i class="fas fa-images fa-3x mb-3"></i>
+                            <p>Carousel Container Test</p>
+                            <p><small>Should be responsive</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button Test -->
+        <div class="test-section">
+            <h2>Button Layout Test</h2>
+            <div class="text-center">
+                <button class="btn btn-primary me-2 mb-2">Primary Button</button>
+                <button class="btn btn-success me-2 mb-2">Success Button</button>
+                <button class="btn btn-danger me-2 mb-2">Danger Button</button>
+                <button class="btn btn-info me-2 mb-2">Info Button</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    
+    <script>
+        function updateDebugInfo() {
+            const screenSize = `${screen.width}x${screen.height}`;
+            const viewportSize = `${window.innerWidth}x${window.innerHeight}`;
+            const container = document.querySelector('.container');
+            const containerWidth = container ? `${container.offsetWidth}px` : 'N/A';
+            
+            document.getElementById('screen-size').textContent = screenSize;
+            document.getElementById('viewport-size').textContent = viewportSize;
+            document.getElementById('container-width').textContent = containerWidth;
+        }
+        
+        // Update debug info on load and resize
+        window.addEventListener('load', updateDebugInfo);
+        window.addEventListener('resize', updateDebugInfo);
+        
+        // Update every second to catch any changes
+        setInterval(updateDebugInfo, 1000);
+    </script>
+</body>
+</html>
